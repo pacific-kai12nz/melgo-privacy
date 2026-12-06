@@ -26,6 +26,10 @@ Your settings (language, text size, chosen station and so on) are saved **only o
 
 To show live times, MELGO downloads the public transport data feeds through our feed server. These requests contain **no personal information** — every phone asks for the same public feeds. Like any website, the hosting provider (Cloudflare) can see the network (IP) address that a request comes from; we do not log or keep it.
 
+## Translated service changes
+
+If your language is not English, MELGO asks our feed server to translate the official service-change notices. Only the language you chose and the public notice text are sent. The text is translated by Cloudflare Workers AI and kept on the feed server so it is not translated twice. Nothing about you is sent.
+
 ## Directions
 
 When you tap “Get directions in Maps”, MELGO opens Google Maps or Apple Maps with the start and destination you typed. From then on, that app’s own privacy policy applies.
